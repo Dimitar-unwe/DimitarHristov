@@ -1,0 +1,7 @@
+*.class
+bin/
+out/
+.env
+.env.*
+*.local.sql
+*.local.ps1
